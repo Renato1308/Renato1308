@@ -17,5 +17,5 @@ Bem-vindo ao meu perfil! Sou um entusiasta de tecnologia em transição de carre
 - **[Desafios Azure](Link_Do_Seu_Projeto_Aqui):** Repositório com resoluções de lógica sobre serviços de nuvem.
 
 ## 📩 Vamos conversar?
-- **LinkedIn:** [Renato da Silva Araujo](https://www.linkedin.com/in/renato-da-silva-araujo-%F0%9F%8F%B3%EF%B8%8F%E2%80%8D%F0%9F%8C%88-363a361b0/)
+- **LinkedIn:** [Renato da Silva Araujo]( https://www.linkedin.com/in/renato-da-silva-araujo-363a361b0?utm_source=share_via&utm_content=profile&utm_medium=member_android )
 - **GitHub:** [Renato1308](https://github.com/Renato1308)
