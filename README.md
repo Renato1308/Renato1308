@@ -1,20 +1,53 @@
-# Olá, eu sou o Renato! 👋
+Olá, eu sou Renato! 👋
 
-Bem-vindo ao meu perfil! Sou um entusiasta de tecnologia em transição de carreira, focando meus estudos em desenvolvimento de software e soluções em nuvem.
+Bem-vindo ao meu perfil!
 
-## 🚀 Sobre Mim
-- 🐍 **Apaixonado por Python:** Minha linguagem principal, onde desenvolvo lógica, scripts e automações.
-- ☁️ **Estudante de Azure:** Explorando o ecossistema de nuvem da Microsoft para hospedar e escalar aplicações.
-- 🎯 **Objetivo:** Buscando minha primeira oportunidade como Desenvolvedor Júnior ou Estagiário.
+Sou formado em Análise e Desenvolvimento de Sistemas e estou em transição para minha primeira oportunidade na área de Tecnologia, com foco em Python, automação, backend e análise de dados.
 
-## 🛠️ Tecnologias e Ferramentas
-- **Linguagens:** Python
-- **Cloud:** Microsoft Azure (Fundamentos, Storage, Cosmos DB)
-- **Ferramentas:** Git, GitHub, VS Code
+🚀 Sobre Mim
 
-## 📁 Projetos em Destaque
-- **[Validador de CPF Serverless](Link_Do_Seu_Projeto_Aqui):** Microsserviço em Python focado em escalabilidade e baixo custo.
-- **[Desafios Azure](Link_Do_Seu_Projeto_Aqui):** Repositório com resoluções de lógica sobre serviços de nuvem.
+🐍 Python como principal linguagem
+Desenvolvendo automações, APIs e soluções práticas para problemas do dia a dia.
+
+📊 Interesse em Dados e BI
+Buscando evoluir em análise de dados, dashboards e projetos que unem tecnologia e tomada de decisão.
+
+🖥️ Experiência com Infra e Redes
+Também tenho interesse em infraestrutura, redes e suporte técnico com visão prática e organizada.
+
+🎯 Objetivo Profissional
+Conquistar minha primeira oportunidade como Desenvolvedor Júnior, Analista de Dados Júnior ou área de suporte técnico com foco em tecnologia.
+
+🛠️ Tecnologias e Ferramentas
+Linguagens
+Python
+SQL
+JavaScript
+HTML / CSS
+Ferramentas
+Git
+GitHub
+VS Code
+Power BI
+Pacote Office
+Conhecimentos
+Automação de Processos
+APIs REST
+Banco de Dados
+Lógica de Programação
+Redes e Infraestrutura Básica
+📁 Projetos em Destaque
+📂 File Organizer Pro
+
+Automação em Python para organização de arquivos por tipo e geração de relatórios automáticos.
+
+🚀 User API System
+
+API REST desenvolvida com Python + Flask para cadastro e gerenciamento de usuários.
+
+📊 Sales Dashboard Python
+
+Projeto de análise de dados com Python, gráficos e dashboard visual para tomada de decisão.
 
 ## 📩 Vamos conversar?
 - **LinkedIn:** [Renato da Silva Araujo]( https://www.linkedin.com/in/renato-da-silva-araujo-363a361b0?utm_source=share_via&utm_content=profile&utm_medium=member_android )
